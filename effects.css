@@ -1,0 +1,47 @@
+
+body{
+    text-align: center;
+}
+
+/*The picture of the gtr dangles for a bit and falls off the screen using a timing function and a function that rotates the image to give it the falling animation.*/
+@keyframes gtrfall{
+    0% {
+        animation-timing-function: ease-in-out;
+    }
+    20%, 60% {
+        transform: rotate3d(0,0,1, 80deg);
+    }
+    40%, 80% {
+        transform: rotate3d(0,0,1. 60deg);
+        opacity: 1;
+    }
+    to {
+        transform: translate3d(0, 700px, 0);
+        opacity: 0;
+    }
+}
+
+.gtrfall {
+    animation-duration: 5s;
+    animation-name: gtrfall;
+    transform-origin: top left;
+}
+
+/* When you hover over the button the button gets very big and changes colors through transforming with a large scale. */
+.coolbutton {
+  background-color: #c12206;
+  color: rgb(0, 0, 0);
+  padding: 20px 40px
+  border;
+  border-radius: 100px;
+  transition: background-color 0.8s ease, transform 0.5s ease; 
+}
+
+.coolbutton:hover {
+  background-color: #093564; 
+  transform: scale(20); 
+}
+
+a:hover {
+  color: #FFA500;
+}
